@@ -1,0 +1,1487 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Fácil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Conecta Fácil</h1>
+        <p>A internet é para todos!</p>
+    </header>
+
+    <main>
+      
+   <div class="acessibilidade"
+     role="group"
+     aria-label="Controles de acessibilidade">
+     
+    <button id="diminuirFonte" type="button">
+        A− Diminuir letras
+    </button>
+
+    <button id="aumentarFonte" type="button">
+        A+ Aumentar letras
+    </button>
+
+  <button id="contraste" type="button">
+    Alto contraste
+  </button>
+
+  <button id="lerTexto" type="button">
+    🔊 Ler conteúdo
+</button>
+
+<button id="pararLeitura" type="button">
+    ⏹ Parar leitura
+</button>
+   </div>
+     
+  <h2> o que você deseja aprender ?</h2>
+
+   <div class="pesquisa">
+
+  <input
+    type="search"
+    id="campoPesquisa"
+    aria-label="Pesquisar conteúdos de aprendizagem"
+    placeholder="O que você deseja aprender?"
+>
+   </div>
+    
+      <section class="cards">
+
+  <article class="card">
+    <h3>Aprender a usar o celular</h3>
+
+    <p>Aprenda funções básicas do seu aparelho.</p>
+
+    <button class="botao-aprender"
+    onclick="mostrarTutorial('tutorialCelular')">
+    Aprender agora
+    </button>
+
+      <div id="tutorialCelular" class="tutorial">
+    <h4>Conhecendo seu celular</h4>
+
+    <p>1. Observe os botões laterais do aparelho.</p>
+
+    <p>2. Aprenda a aumentar e diminuir o volume.</p>
+
+    <p>3. Explore as configurações do celular.</p>
+      </div>
+   </article>
+
+    
+<article class="card">
+
+    <h3>Aprender a usar o WhatsApp</h3>
+
+    <p>
+        Aprenda a conversar, enviar fotos, fazer chamadas
+        e utilizar o WhatsApp com segurança.
+    </p>
+
+    <button class="botao-aprender"
+    type="button"
+    aria-expanded="false"
+    aria-controls="tutorialWhatsApp"
+    onclick="mostrarTutorial('tutorialWhatsApp', this)">
+    Aprender agora
+    </button>
+
+    <div id="tutorialWhatsApp" class="tutorial">
+
+        <h4>1. O que é o WhatsApp?</h4>
+
+        <p>
+            O WhatsApp é um aplicativo de comunicação.
+            Com ele, você pode conversar com outras pessoas,
+            enviar fotos, vídeos, documentos e realizar
+            chamadas de voz e vídeo pela internet.
+        </p>
+
+        <h4>2. Como instalar o WhatsApp?</h4>
+
+        <ol>
+            <li>Abra a Play Store no celular Android.</li>
+            <li>Toque na barra de pesquisa.</li>
+            <li>Digite WhatsApp.</li>
+            <li>Confira se o aplicativo é o WhatsApp Messenger
+            publicado pela WhatsApp LLC.</li>
+            <li>Toque em Instalar.</li>
+            <li>Aguarde o download terminar e abra o aplicativo.</li>
+        </ol>
+
+        <h4>3. Como configurar sua conta?</h4>
+
+        <ol>
+            <li>Abra o WhatsApp.</li>
+            <li>Leia e aceite os termos apresentados.</li>
+            <li>Informe seu número de telefone com o código
+            do país e o DDD.</li>
+            <li>Confira se o número está correto.</li>
+            <li>Digite o código de confirmação recebido,
+            quando solicitado.</li>
+            <li>Configure seu nome e, se desejar, uma foto
+            de perfil.</li>
+        </ol>
+
+        <p>
+            <strong>Atenção:</strong> nunca compartilhe seu
+            código de confirmação com outras pessoas.
+        </p>
+
+        <h4>4. Como encontrar uma pessoa?</h4>
+
+        <ol>
+            <li>Salve o número da pessoa nos contatos do celular.</li>
+            <li>Abra o WhatsApp.</li>
+            <li>Toque no botão para iniciar uma nova conversa.</li>
+            <li>Procure o nome do contato.</li>
+            <li>Toque no nome para abrir a conversa.</li>
+        </ol>
+
+        <h4>5. Como enviar uma mensagem?</h4>
+
+        <ol>
+            <li>Abra a conversa da pessoa.</li>
+            <li>Toque no campo de mensagem, na parte inferior.</li>
+            <li>Digite o texto que deseja enviar.</li>
+            <li>Toque no botão de enviar.</li>
+        </ol>
+
+        <h4>6. Como enviar um áudio?</h4>
+
+        <ol>
+            <li>Abra uma conversa.</li>
+            <li>Localize o ícone de microfone.</li>
+            <li>Toque e segure o microfone para gravar.</li>
+            <li>Fale sua mensagem.</li>
+            <li>Solte o botão para enviar, ou utilize
+            o controle de bloqueio da gravação, se disponível.</li>
+        </ol>
+
+        <h4>7. Como enviar fotos e vídeos?</h4>
+
+        <ol>
+            <li>Entre na conversa desejada.</li>
+            <li>Toque no ícone de anexo ou câmera.</li>
+            <li>Escolha Galeria ou Câmera.</li>
+            <li>Selecione a foto ou grave um vídeo.</li>
+            <li>Confira o conteúdo e toque em enviar.</li>
+        </ol>
+
+        <h4>8. Como enviar documentos?</h4>
+
+        <ol>
+            <li>Abra a conversa.</li>
+            <li>Toque no ícone de anexo.</li>
+            <li>Escolha a opção Documento.</li>
+            <li>Localize o arquivo no celular.</li>
+            <li>Selecione o documento e toque em enviar.</li>
+        </ol>
+
+        <h4>9. Como fazer chamadas?</h4>
+
+        <p><strong>Chamada de voz:</strong></p>
+
+        <ol>
+            <li>Abra a conversa do contato.</li>
+            <li>Toque no ícone de telefone.</li>
+            <li>Aguarde a pessoa atender.</li>
+        </ol>
+
+        <p><strong>Chamada de vídeo:</strong></p>
+
+        <ol>
+            <li>Abra a conversa do contato.</li>
+            <li>Toque no ícone de câmera.</li>
+            <li>Permita o acesso à câmera e ao microfone,
+            se solicitado.</li>
+            <li>Aguarde a pessoa atender.</li>
+        </ol>
+
+        <h4>10. Como criar um grupo?</h4>
+
+        <ol>
+            <li>Abra o WhatsApp.</li>
+            <li>Inicie uma nova conversa.</li>
+            <li>Escolha a opção Novo grupo.</li>
+            <li>Selecione as pessoas que deseja adicionar.</li>
+            <li>Defina um nome para o grupo.</li>
+            <li>Finalize a criação.</li>
+        </ol>
+
+        <h4>11. Como bloquear alguém?</h4>
+
+        <ol>
+            <li>Abra a conversa da pessoa.</li>
+            <li>Toque no nome ou número do contato.</li>
+            <li>Procure a opção Bloquear.</li>
+            <li>Confirme a ação.</li>
+        </ol>
+
+        <h4>12. Cuidados importantes</h4>
+
+        <ul>
+            <li>Nunca compartilhe senhas ou códigos de confirmação.</li>
+            <li>Desconfie de pedidos urgentes de dinheiro.</li>
+            <li>Não abra links enviados por desconhecidos.</li>
+            <li>Confirme com a pessoa por outro meio
+            antes de fazer transferências.</li>
+            <li>Não envie documentos pessoais para desconhecidos.</li>
+        </ul>
+
+        <h4>13. Vamos praticar?</h4>
+
+        <p>
+            Agora que você aprendeu, tente realizar estas
+            atividades:
+        </p>
+
+        <ol>
+            <li>Abra uma conversa com alguém conhecido.</li>
+            <li>Envie uma mensagem de texto.</li>
+            <li>Grave e envie um áudio.</li>
+            <li>Envie uma fotografia.</li>
+            <li>Faça uma chamada de voz com alguém de confiança.</li>
+        </ol>
+
+        <p>
+            Parabéns! Você está aprendendo a utilizar
+            o WhatsApp.
+        </p>
+
+    </div>
+
+</article>
+
+  
+<article class="card">
+
+    <h3>Aprender a usar o e-mail</h3>
+
+    <p>
+        Aprenda a criar uma conta, enviar mensagens,
+        receber arquivos e utilizar seu e-mail com segurança.
+    </p>
+
+    <button class="botao-aprender"
+    type="button"
+    aria-expanded="false"
+    aria-controls="mostrarTutorial"
+    onclick="mostrarTutorial('tutorialEmail', this)">
+    Aprender agora
+    </button>
+
+    <div id="tutorialEmail" class="tutorial">
+
+        <h4>1. O que é um e-mail?</h4>
+
+        <p>
+            E-mail é uma forma de enviar e receber mensagens
+            pela internet. Ele permite compartilhar textos,
+            fotografias e documentos.
+        </p>
+
+        <p>
+            Um endereço de e-mail geralmente possui este formato:
+            exemplo@gmail.com.
+        </p>
+
+        <h4>2. O que é o Gmail?</h4>
+
+        <p>
+            O Gmail é um serviço de e-mail oferecido pelo Google.
+            Com ele, você pode enviar, receber e organizar
+            mensagens eletrônicas.
+        </p>
+
+        <h4>3. Como criar uma conta no Gmail?</h4>
+
+        <ol>
+            <li>Abra o aplicativo Gmail ou acesse o site oficial do Google.</li>
+            <li>Escolha a opção para adicionar uma conta.</li>
+            <li>Selecione Google, se necessário.</li>
+            <li>Toque em Criar conta.</li>
+            <li>Informe os dados solicitados.</li>
+            <li>Escolha um endereço de e-mail disponível.</li>
+            <li>Crie uma senha forte e siga as instruções apresentadas.</li>
+            <li>Conclua as etapas de confirmação, quando solicitadas.</li>
+        </ol>
+
+        <p>
+            <strong>Atenção:</strong> guarde sua senha em um
+            local seguro e nunca a compartilhe com desconhecidos.
+        </p>
+
+        <h4>4. Como entrar na sua conta?</h4>
+
+        <ol>
+            <li>Abra o Gmail.</li>
+            <li>Informe seu endereço de e-mail.</li>
+            <li>Toque em Avançar.</li>
+            <li>Digite sua senha.</li>
+            <li>Siga as instruções para acessar sua caixa de entrada.</li>
+        </ol>
+
+        <h4>5. Como enviar um e-mail?</h4>
+
+        <ol>
+            <li>Abra o Gmail.</li>
+            <li>Toque em Escrever ou no botão de nova mensagem.</li>
+            <li>No campo Para, informe o endereço do destinatário.</li>
+            <li>No campo Assunto, escreva o tema da mensagem.</li>
+            <li>Digite sua mensagem no espaço principal.</li>
+            <li>Confira se o endereço está correto.</li>
+            <li>Toque no botão Enviar.</li>
+        </ol>
+
+        <h4>6. Como responder a um e-mail?</h4>
+
+        <ol>
+            <li>Abra a mensagem recebida.</li>
+            <li>Procure a opção Responder.</li>
+            <li>Digite sua resposta.</li>
+            <li>Toque em Enviar.</li>
+        </ol>
+
+        <h4>7. Como encaminhar uma mensagem?</h4>
+
+        <ol>
+            <li>Abra o e-mail que deseja encaminhar.</li>
+            <li>Procure a opção Encaminhar.</li>
+            <li>Informe o endereço da pessoa que receberá a mensagem.</li>
+            <li>Se desejar, escreva uma explicação.</li>
+            <li>Confira os dados e toque em Enviar.</li>
+        </ol>
+
+        <h4>8. Como anexar uma fotografia ou documento?</h4>
+
+        <ol>
+            <li>Comece a escrever uma nova mensagem.</li>
+            <li>Procure o ícone de clipe de papel.</li>
+            <li>Toque nele para adicionar um anexo.</li>
+            <li>Escolha o arquivo que deseja enviar.</li>
+            <li>Aguarde o arquivo ser anexado.</li>
+            <li>Confira a mensagem e toque em Enviar.</li>
+        </ol>
+
+        <h4>9. Como abrir arquivos recebidos?</h4>
+
+        <ol>
+            <li>Abra a mensagem que contém o arquivo.</li>
+            <li>Localize o documento ou a fotografia.</li>
+            <li>Toque no arquivo para visualizar.</li>
+            <li>Se necessário, utilize a opção de baixar.</li>
+        </ol>
+
+        <p>
+            Não abra arquivos inesperados de remetentes
+            desconhecidos.
+        </p>
+
+        <h4>10. Como encontrar um e-mail antigo?</h4>
+
+        <ol>
+            <li>Abra o Gmail.</li>
+            <li>Toque na barra de pesquisa.</li>
+            <li>Digite o nome do remetente ou uma palavra
+            que aparece na mensagem.</li>
+            <li>Confira os resultados encontrados.</li>
+        </ol>
+
+        <h4>11. O que são as pastas do Gmail?</h4>
+
+        <ul>
+            <li><strong>Caixa de entrada:</strong> mensagens recebidas.</li>
+            <li><strong>Enviados:</strong> mensagens que você enviou.</li>
+            <li><strong>Rascunhos:</strong> mensagens ainda não enviadas.</li>
+            <li><strong>Spam:</strong> mensagens identificadas como suspeitas.</li>
+            <li><strong>Lixeira:</strong> mensagens excluídas.</li>
+        </ul>
+
+        <h4>12. Esqueceu sua senha?</h4>
+
+        <ol>
+            <li>Na tela de login do Google, informe seu e-mail.</li>
+            <li>Escolha a opção Esqueceu a senha?, se aparecer.</li>
+            <li>Siga as etapas de recuperação apresentadas.</li>
+            <li>Utilize os meios de confirmação solicitados.</li>
+            <li>Crie uma nova senha, se a recuperação for aprovada.</li>
+        </ol>
+
+        <h4>13. Como se proteger de golpes?</h4>
+
+        <ul>
+            <li>Desconfie de mensagens que prometem prêmios.</li>
+            <li>Não informe sua senha por e-mail.</li>
+            <li>Não clique em links suspeitos.</li>
+            <li>Confira o endereço de quem enviou a mensagem.</li>
+            <li>Desconfie de cobranças e ameaças urgentes.</li>
+            <li>Não baixe anexos inesperados.</li>
+        </ul>
+
+        <h4>14. Vamos praticar?</h4>
+
+        <ol>
+            <li>Abra sua conta de e-mail.</li>
+            <li>Localize a caixa de entrada.</li>
+            <li>Escreva uma mensagem para alguém conhecido.</li>
+            <li>Preencha o campo de assunto.</li>
+            <li>Envie a mensagem.</li>
+            <li>Depois, procure a mensagem na pasta Enviados.</li>
+        </ol>
+
+        <p>
+            Parabéns! Você aprendeu as principais funções
+            do e-mail.
+        </p>
+
+    </div>
+
+</article>
+
+  
+<article class="card">
+
+    <h3>Aprender a usar aplicativos</h3>
+
+    <p>
+        Descubra como encontrar, instalar, utilizar,
+        atualizar e remover aplicativos do seu celular.
+    </p>
+
+    <button class="botao-aprender"
+    type="button"
+    aria-expanded="false"
+    aria-controls="tutorialApps"
+    onclick="mostrarTutorial('tutorialApps', this)">
+    Aprender agora
+    </button>
+
+    <div id="tutorialApps" class="tutorial">
+
+        <h4>1. O que são aplicativos?</h4>
+
+        <p>
+            Aplicativos, também chamados de apps, são programas
+            que podemos instalar no celular ou tablet para
+            realizar diferentes atividades.
+        </p>
+
+        <p>Alguns exemplos:</p>
+
+        <ul>
+            <li>WhatsApp: conversar com outras pessoas.</li>
+            <li>Google Maps: consultar mapas e trajetos.</li>
+            <li>YouTube: assistir a vídeos.</li>
+            <li>Gmail: enviar e receber e-mails.</li>
+            <li>Aplicativos bancários: consultar serviços financeiros.</li>
+        </ul>
+
+        <h4>2. O que é a Play Store?</h4>
+
+        <p>
+            A Play Store é a loja oficial de aplicativos para
+            dispositivos Android compatíveis. Nela podemos
+            encontrar aplicativos, jogos e outros conteúdos.
+        </p>
+
+        <h4>3. Como encontrar a Play Store?</h4>
+
+        <ol>
+            <li>Desbloqueie seu celular.</li>
+            <li>Procure o ícone da Play Store na tela inicial
+            ou na lista de aplicativos.</li>
+            <li>Toque no ícone para abrir a loja.</li>
+            <li>Aguarde o carregamento da página.</li>
+        </ol>
+
+        <h4>4. Como pesquisar um aplicativo?</h4>
+
+        <ol>
+            <li>Abra a Play Store.</li>
+            <li>Toque na barra de pesquisa.</li>
+            <li>Digite o nome do aplicativo desejado.</li>
+            <li>Confira os resultados apresentados.</li>
+            <li>Selecione o aplicativo correto.</li>
+        </ol>
+
+        <h4>5. Como saber se um aplicativo é confiável?</h4>
+
+        <p>Antes de instalar, observe:</p>
+
+        <ul>
+            <li>O nome do desenvolvedor.</li>
+            <li>As avaliações e comentários dos usuários.</li>
+            <li>A quantidade de downloads.</li>
+            <li>As informações e imagens da página do aplicativo.</li>
+            <li>As permissões solicitadas.</li>
+        </ul>
+
+        <p>
+            <strong>Atenção:</strong> avaliações e downloads
+            não garantem segurança. Confira também se o
+            desenvolvedor é realmente o responsável pelo aplicativo.
+        </p>
+
+        <h4>6. Como instalar um aplicativo?</h4>
+
+        <ol>
+            <li>Abra a Play Store.</li>
+            <li>Pesquise o aplicativo desejado.</li>
+            <li>Confira se escolheu o aplicativo correto.</li>
+            <li>Toque em Instalar.</li>
+            <li>Aguarde o download e a instalação.</li>
+            <li>Toque em Abrir para começar a utilizar.</li>
+        </ol>
+
+        <h4>7. Como abrir um aplicativo?</h4>
+
+        <ol>
+            <li>Volte para a tela inicial do celular.</li>
+            <li>Procure o ícone do aplicativo instalado.</li>
+            <li>Toque uma vez no ícone.</li>
+            <li>Aguarde o aplicativo abrir.</li>
+        </ol>
+
+        <h4>8. Como atualizar aplicativos?</h4>
+
+        <ol>
+            <li>Abra a Play Store.</li>
+            <li>Toque na sua foto de perfil.</li>
+            <li>Procure a opção de gerenciar aplicativos e dispositivo.</li>
+            <li>Confira se existem atualizações disponíveis.</li>
+            <li>Selecione o aplicativo e toque em Atualizar.</li>
+        </ol>
+
+        <p>
+            Atualizações podem corrigir erros, melhorar funções
+            e corrigir problemas de segurança.
+        </p>
+
+        <h4>9. Como desinstalar um aplicativo?</h4>
+
+        <ol>
+            <li>Localize o aplicativo que deseja remover.</li>
+            <li>Toque e mantenha o dedo pressionado sobre o ícone.</li>
+            <li>Procure a opção Desinstalar, se disponível.</li>
+            <li>Confirme a remoção.</li>
+        </ol>
+
+        <p>
+            Também é possível procurar o aplicativo na Play Store
+            e utilizar a opção Desinstalar, quando disponível.
+        </p>
+
+        <h4>10. O que são permissões?</h4>
+
+        <p>
+            Permissões são autorizações que um aplicativo solicita
+            para acessar determinados recursos do celular.
+        </p>
+
+        <p>Exemplos:</p>
+
+        <ul>
+            <li>Câmera: permite tirar fotografias.</li>
+            <li>Microfone: permite gravar áudio.</li>
+            <li>Localização: permite identificar onde você está.</li>
+            <li>Contatos: permite acessar seus contatos.</li>
+            <li>Fotos e vídeos: permite acessar arquivos de mídia.</li>
+        </ul>
+
+        <h4>11. Como controlar as permissões?</h4>
+
+        <ol>
+            <li>Abra as Configurações do celular.</li>
+            <li>Procure Aplicativos.</li>
+            <li>Selecione o aplicativo desejado.</li>
+            <li>Procure a opção Permissões.</li>
+            <li>Confira quais recursos estão autorizados.</li>
+            <li>Altere as permissões conforme sua necessidade.</li>
+        </ol>
+
+        <p>
+            Permita somente os acessos necessários para
+            as funções que você deseja utilizar.
+        </p>
+
+        <h4>12. Como economizar espaço no celular?</h4>
+
+        <ol>
+            <li>Remova aplicativos que não utiliza.</li>
+            <li>Apague arquivos desnecessários.</li>
+            <li>Confira o armazenamento nas configurações.</li>
+            <li>Evite instalar aplicativos desconhecidos.</li>
+            <li>Faça cópias de segurança dos arquivos importantes.</li>
+        </ol>
+
+        <h4>13. O que fazer quando um aplicativo não funciona?</h4>
+
+        <ol>
+            <li>Confira se a internet está funcionando.</li>
+            <li>Feche e abra novamente o aplicativo.</li>
+            <li>Verifique se existe uma atualização disponível.</li>
+            <li>Reinicie o celular, se necessário.</li>
+            <li>Se o problema continuar, procure o suporte oficial.</li>
+        </ol>
+
+        <h4>14. Cuidados importantes</h4>
+
+        <ul>
+            <li>Instale aplicativos de fontes confiáveis.</li>
+            <li>Não instale arquivos enviados por desconhecidos.</li>
+            <li>Desconfie de aplicativos que prometem vantagens milagrosas.</li>
+            <li>Não informe senhas em aplicativos suspeitos.</li>
+            <li>Confira as permissões antes de autorizar acessos.</li>
+            <li>Mantenha seus aplicativos atualizados.</li>
+        </ul>
+
+        <h4>15. Vamos praticar?</h4>
+
+        <p>Experimente realizar estas atividades:</p>
+
+        <ol>
+            <li>Encontre a Play Store no seu celular.</li>
+            <li>Pesquise um aplicativo conhecido.</li>
+            <li>Confira o nome do desenvolvedor.</li>
+            <li>Veja quais informações aparecem na página.</li>
+            <li>Confira as permissões de um aplicativo instalado.</li>
+            <li>Verifique se existem atualizações disponíveis.</li>
+        </ol>
+
+        <p>
+            Parabéns! Você aprendeu a encontrar, instalar
+            e administrar aplicativos.
+        </p>
+
+    </div>
+
+</article>
+
+    <article class="card">
+    <h3>Navegar na internet</h3>
+        <p>Aprenda a pesquisar e encontrar informações.</p>
+
+
+       <button class="botao-aprender"
+    type="button"
+    aria-expanded="false"
+    aria-controls="tutorialInternet"
+    onclick="mostrarTutorial('tutorialInternet', this)">
+    Aprender agora
+       </button>
+      
+        <div id="tutorialInternet" class="tutorial">
+    
+<h4>1. O que é a internet?</h4>
+
+<p>
+    A internet é uma rede que conecta computadores,
+    celulares e outros dispositivos do mundo inteiro.
+    Ela permite acessar informações, conversar,
+    estudar, trabalhar e utilizar serviços.
+</p>
+
+<h4>2. O que é um navegador?</h4>
+
+<p>
+    Um navegador é um aplicativo utilizado para acessar
+    páginas e sites da internet.
+</p>
+
+<p>Alguns exemplos são:</p>
+
+<ul>
+    <li>Google Chrome.</li>
+    <li>Mozilla Firefox.</li>
+    <li>Microsoft Edge.</li>
+    <li>Samsung Internet.</li>
+</ul>
+
+<h4>3. Como abrir um navegador?</h4>
+
+<ol>
+    <li>Desbloqueie seu celular.</li>
+    <li>Procure o ícone de um navegador.</li>
+    <li>Toque no ícone para abrir.</li>
+    <li>Aguarde a página inicial carregar.</li>
+</ol>
+
+<h4>4. Como fazer uma pesquisa?</h4>
+
+<ol>
+    <li>Abra o navegador.</li>
+    <li>Toque na barra de endereço ou pesquisa.</li>
+    <li>Digite o assunto que deseja encontrar.</li>
+    <li>Toque em Pesquisar ou Ir no teclado.</li>
+    <li>Observe os resultados apresentados.</li>
+    <li>Toque no resultado que deseja consultar.</li>
+</ol>
+
+<h4>5. Como acessar um site pelo endereço?</h4>
+
+<ol>
+    <li>Abra o navegador.</li>
+    <li>Toque na barra de endereço, na parte superior.</li>
+    <li>Digite o endereço do site.</li>
+    <li>Confira se digitou corretamente.</li>
+    <li>Toque em Ir no teclado.</li>
+</ol>
+
+<p>
+    Exemplo: você pode acessar o site
+    www.gov.br para encontrar serviços do Governo Federal.
+</p>
+
+<h4>6. Como voltar para uma página anterior?</h4>
+
+<ol>
+    <li>Observe os controles do navegador.</li>
+    <li>Toque na seta para voltar.</li>
+    <li>Para retornar à página seguinte, utilize a seta
+    para avançar, quando disponível.</li>
+</ol>
+
+<h4>7. Como abrir uma nova aba?</h4>
+
+<ol>
+    <li>Procure o botão de abas do navegador.</li>
+    <li>Toque no símbolo de adicionar (+), quando disponível.</li>
+    <li>Uma nova aba será aberta.</li>
+    <li>Agora você pode acessar outro site sem fechar
+    a página anterior.</li>
+</ol>
+
+<h4>8. Como salvar um site nos favoritos?</h4>
+
+<ol>
+    <li>Abra o site que deseja guardar.</li>
+    <li>Toque no menu do navegador.</li>
+    <li>Procure a opção Adicionar aos favoritos
+    ou Salvar favorito.</li>
+    <li>Confirme a ação.</li>
+    <li>Depois, procure seus favoritos no menu do navegador.</li>
+</ol>
+
+<h4>9. Como baixar um arquivo?</h4>
+
+<ol>
+    <li>Acesse um site confiável que disponibilize o arquivo.</li>
+    <li>Procure o botão de download.</li>
+    <li>Confira o nome e o tipo do arquivo.</li>
+    <li>Toque em Baixar, se tiver certeza de que deseja o arquivo.</li>
+    <li>Aguarde o download terminar.</li>
+    <li>Procure o arquivo na pasta Downloads do celular.</li>
+</ol>
+
+<p>
+    Atenção: não baixe arquivos desconhecidos ou enviados
+    por páginas suspeitas.
+</p>
+
+<h4>10. Como compartilhar um site?</h4>
+
+<ol>
+    <li>Abra a página que deseja compartilhar.</li>
+    <li>Procure a opção Compartilhar no navegador.</li>
+    <li>Escolha o aplicativo pelo qual deseja enviar o endereço.</li>
+    <li>Selecione a pessoa que receberá o link.</li>
+    <li>Envie a mensagem.</li>
+</ol>
+
+<h4>11. Como identificar um site confiável?</h4>
+
+<ul>
+    <li>Confira se o endereço está escrito corretamente.</li>
+    <li>Observe se utiliza HTTPS e apresenta o símbolo
+    de conexão segura.</li>
+    <li>Confira se o site pertence à instituição esperada.</li>
+    <li>Desconfie de ofertas muito vantajosas.</li>
+    <li>Não informe senhas em páginas suspeitas.</li>
+    <li>Procure informações sobre a instituição responsável.</li>
+</ul>
+
+<p>
+    Importante: o HTTPS protege a conexão, mas não garante
+    que o conteúdo do site seja verdadeiro ou confiável.
+</p>
+
+<h4>12. O que são anúncios na internet?</h4>
+
+<p>
+    Anúncios são conteúdos de divulgação de produtos,
+    serviços ou empresas. Eles podem aparecer em sites,
+    vídeos e resultados de pesquisa.
+</p>
+
+<p>
+    Tenha cuidado com anúncios que prometem prêmios,
+    dinheiro fácil ou benefícios milagrosos.
+</p>
+
+<h4>13. O que fazer quando a internet não funciona?</h4>
+
+<ol>
+    <li>Confira se o Wi-Fi ou os dados móveis estão ativados.</li>
+    <li>Verifique se o celular está conectado à rede.</li>
+    <li>Tente abrir outro site.</li>
+    <li>Se necessário, desligue e ligue novamente o Wi-Fi.</li>
+    <li>Reinicie o navegador.</li>
+    <li>Se o problema continuar, procure ajuda técnica.</li>
+</ol>
+
+<h4>14. Cuidados ao navegar na internet</h4>
+
+<ul>
+    <li>Não compartilhe informações pessoais com desconhecidos.</li>
+    <li>Não informe senhas em links recebidos por mensagens.</li>
+    <li>Evite clicar em anúncios suspeitos.</li>
+    <li>Confira a origem das notícias antes de compartilhá-las.</li>
+    <li>Utilize senhas fortes e diferentes para suas contas.</li>
+    <li>Saia da sua conta quando utilizar um dispositivo público.</li>
+</ul>
+
+<h4>15. Vamos praticar?</h4>
+
+<p>Experimente realizar estas atividades:</p>
+
+<ol>
+    <li>Abra o navegador do seu celular.</li>
+    <li>Pesquise uma informação de seu interesse.</li>
+    <li>Abra um dos resultados encontrados.</li>
+    <li>Volte para a página anterior.</li>
+    <li>Abra uma nova aba.</li>
+    <li>Acesse um site oficial que você conhece.</li>
+</ol>
+
+<p>
+    Parabéns! Você aprendeu a realizar pesquisas
+    e navegar pela internet.
+</p>
+ </div>
+    </article>
+
+    <article class="card">
+        <h3>Segurança digital</h3>
+        <p>Aprenda a identificar golpes na internet.</p>
+
+         <button class="botao-aprender"
+    type="button"
+    aria-expanded="false"
+    aria-controls="tutorialSeguranca"
+    onclick="mostrarTutorial('tutorialSeguranca', this)">
+    Aprender agora
+         </button>
+
+         <div id="tutorialSeguranca" class="tutorial">
+     
+           <h4>1. O que é segurança digital?</h4>
+
+<p>
+    Segurança digital é o conjunto de cuidados utilizados
+    para proteger informações, dispositivos e contas
+    durante o uso da internet.
+</p>
+
+<h4>2. O que são dados pessoais?</h4>
+
+<p>
+    Dados pessoais são informações que podem identificar
+    uma pessoa ou revelar detalhes sobre sua vida.
+</p>
+
+<p>Exemplos:</p>
+
+<ul>
+    <li>Nome completo.</li>
+    <li>CPF e documentos pessoais.</li>
+    <li>Endereço residencial.</li>
+    <li>Número de telefone.</li>
+    <li>Senhas e dados bancários.</li>
+</ul>
+
+<h4>3. O que é uma senha segura?</h4>
+
+<p>
+    Uma senha protege o acesso às suas contas e dispositivos.
+    Uma senha forte deve ser difícil de adivinhar.
+</p>
+
+<ul>
+    <li>Utilize senhas longas.</li>
+    <li>Combine letras, números e símbolos.</li>
+    <li>Evite datas de nascimento e nomes conhecidos.</li>
+    <li>Não utilize a mesma senha em todas as contas.</li>
+    <li>Nunca compartilhe suas senhas.</li>
+</ul>
+
+<h4>4. O que é verificação em duas etapas?</h4>
+
+<p>
+    É uma camada adicional de proteção. Além da senha,
+    a conta solicita outra forma de confirmação de identidade.
+</p>
+
+<p>
+    Sempre que possível, ative essa proteção nas contas
+    que oferecem o recurso.
+</p>
+
+<h4>5. O que é um golpe digital?</h4>
+
+<p>
+    É uma tentativa de enganar alguém pela internet
+    para conseguir dinheiro, informações pessoais
+    ou acesso a contas.
+</p>
+
+<h4>6. Como identificar mensagens falsas?</h4>
+
+<p>Desconfie de mensagens que:</p>
+
+<ul>
+    <li>Prometem prêmios ou dinheiro inesperado.</li>
+    <li>Pedem pagamentos urgentes.</li>
+    <li>Afirmam que sua conta será bloqueada imediatamente.</li>
+    <li>Solicitam senhas ou códigos de confirmação.</li>
+    <li>Enviam links desconhecidos.</li>
+    <li>Contêm erros ou informações estranhas.</li>
+</ul>
+
+<h4>7. O que é phishing?</h4>
+
+<p>
+    Phishing é uma fraude em que criminosos tentam
+    se passar por empresas, bancos ou pessoas conhecidas
+    para roubar informações.
+</p>
+
+<p>
+    Antes de clicar em um link, confira cuidadosamente
+    o endereço e confirme a solicitação por um canal oficial.
+</p>
+
+<h4>8. Como se proteger no WhatsApp?</h4>
+
+<ul>
+    <li>Não compartilhe códigos de confirmação.</li>
+    <li>Ative a confirmação em duas etapas.</li>
+    <li>Desconfie de pedidos inesperados de dinheiro.</li>
+    <li>Confirme pedidos suspeitos por uma ligação.</li>
+    <li>Bloqueie e denuncie contatos suspeitos.</li>
+</ul>
+
+<h4>9. Como se proteger de golpes bancários?</h4>
+
+<ul>
+    <li>Utilize somente aplicativos bancários oficiais.</li>
+    <li>Não informe senhas ou códigos por telefone.</li>
+    <li>Não instale aplicativos de acesso remoto a pedido
+    de desconhecidos.</li>
+    <li>Não faça transferências sem confirmar a identidade
+    de quem está solicitando.</li>
+    <li>Confira os dados do destinatário antes de confirmar
+    um pagamento.</li>
+    <li>Em caso de dúvida, entre em contato com o banco
+    pelos canais oficiais.</li>
+</ul>
+
+<h4>10. Como comprar pela internet com segurança?</h4>
+
+<ol>
+    <li>Pesquise a reputação da loja.</li>
+    <li>Confira o endereço oficial do site.</li>
+    <li>Verifique os dados da empresa.</li>
+    <li>Leia as condições de pagamento e entrega.</li>
+    <li>Desconfie de preços muito abaixo do normal.</li>
+    <li>Guarde comprovantes e registros da compra.</li>
+</ol>
+
+<h4>11. Como proteger suas redes sociais?</h4>
+
+<ul>
+    <li>Utilize senhas fortes.</li>
+    <li>Ative a verificação em duas etapas.</li>
+    <li>Evite publicar informações pessoais em excesso.</li>
+    <li>Confira as configurações de privacidade.</li>
+    <li>Não aceite solicitações de pessoas desconhecidas
+    sem verificar quem são.</li>
+    <li>Não compartilhe códigos de acesso.</li>
+</ul>
+
+<h4>12. O que fazer se cair em um golpe?</h4>
+
+<ol>
+    <li>Interrompa o contato com o suspeito.</li>
+    <li>Não envie mais dinheiro ou informações.</li>
+    <li>Entre em contato com o banco pelos canais oficiais,
+    se houver movimentação financeira.</li>
+    <li>Troque as senhas que possam ter sido comprometidas.</li>
+    <li>Guarde mensagens, comprovantes e capturas de tela.</li>
+    <li>Registre a ocorrência junto às autoridades competentes,
+    quando necessário.</li>
+</ol>
+
+<h4>13. Como proteger o celular?</h4>
+
+<ul>
+    <li>Utilize bloqueio de tela com senha ou biometria.</li>
+    <li>Mantenha o sistema atualizado.</li>
+    <li>Instale aplicativos de fontes confiáveis.</li>
+    <li>Não deixe o celular desbloqueado com desconhecidos.</li>
+    <li>Faça cópias de segurança dos arquivos importantes.</li>
+    <li>Saiba como localizar ou bloquear o aparelho em caso de perda.</li>
+</ul>
+
+<h4>14. Como reconhecer notícias falsas?</h4>
+
+<ol>
+    <li>Confira quem publicou a informação.</li>
+    <li>Verifique a data da publicação.</li>
+    <li>Procure a mesma informação em outras fontes confiáveis.</li>
+    <li>Desconfie de títulos exagerados.</li>
+    <li>Não compartilhe informações sem verificar.</li>
+</ol>
+
+<h4>15. Vamos praticar?</h4>
+
+<p>
+    Imagine que você recebeu uma mensagem dizendo:
+    "Parabéns! Você ganhou um prêmio. Clique neste link
+    e informe seus dados para receber o dinheiro."
+</p>
+
+<p>O que você deveria fazer?</p>
+
+<ul>
+    <li>Não clicar no link.</li>
+    <li>Não informar dados pessoais.</li>
+    <li>Verificar se a promoção existe nos canais oficiais.</li>
+    <li>Apagar ou denunciar a mensagem suspeita.</li>
+</ul>
+
+<p>
+    Parabéns! Você aprendeu cuidados importantes
+    para se proteger no ambiente digital.
+</p>
+         </div>
+    </article>
+
+</section>
+
+    
+<section class="quiz">
+
+    <h2>Teste seus conhecimentos!</h2>
+
+    <p>
+        Responda às perguntas e descubra o que você aprendeu
+        sobre tecnologia.
+    </p>
+
+    <h3>Questionário: WhatsApp</h3>
+
+    <form id="quizWhatsApp">
+
+        <p><strong>1. Para que serve o WhatsApp?</strong></p>
+
+        <label>
+            <input type="radio" name="pergunta1" value="a">
+            Para conversar e fazer chamadas.
+        </label>
+
+        <label>
+            <input type="radio" name="pergunta1" value="b">
+            Apenas para tirar fotografias.
+        </label>
+
+        <label>
+            <input type="radio" name="pergunta1" value="c">
+            Para aumentar a memória do celular.
+        </label>
+
+        <p><strong>2. O que você deve fazer com seu código de confirmação?</strong></p>
+
+        <label>
+            <input type="radio" name="pergunta2" value="a">
+            Compartilhar com amigos.
+        </label>
+
+        <label>
+            <input type="radio" name="pergunta2" value="b">
+            Manter em segredo.
+        </label>
+
+        <label>
+            <input type="radio" name="pergunta2" value="c">
+            Publicar nas redes sociais.
+        </label>
+
+        <p><strong>3. Como fazer uma chamada de vídeo?</strong></p>
+
+        <label>
+            <input type="radio" name="pergunta3" value="a">
+            Tocar no ícone de câmera na conversa.
+        </label>
+
+        <label>
+            <input type="radio" name="pergunta3" value="b">
+            Abrir a galeria de fotos.
+        </label>
+
+        <label>
+            <input type="radio" name="pergunta3" value="c">
+            Desligar a internet.
+        </label>
+
+        <button type="button" onclick="corrigirQuizWhatsApp()">
+            Corrigir minhas respostas
+        </button>
+
+    </form>
+
+    <div id="resultadoQuiz" aria-live="polite"></div>
+
+</section>
+
+  <section class="progresso">
+
+    <h2>Meu aprendizado</h2>
+
+    <p>
+        Acompanhe sua evolução no Conecta Fácil!
+    </p>
+
+    <div class="progresso-info">
+        <strong>Seu progresso</strong>
+        <span id="porcentagemProgresso">0%</span>
+    </div>
+
+    
+<div
+    class="barra-progresso"
+    role="progressbar"
+    aria-label="Progresso dos tutoriais"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+    id="barraAcessivel">
+
+    <div id="barraPreenchida"></div>
+
+</div>
+
+<p id="textoProgresso">
+        0 de 6 tutoriais concluídos
+    </p>
+
+    <div class="lista-progresso">
+
+        <div class="item-progresso">
+            <label for="progressoCelular">Aprender a usar o celular</label>
+            <input type="checkbox" id="progressoCelular"
+                onchange="atualizarProgresso()">
+        </div>
+
+        <div class="item-progresso">
+    <label for="progressoWhatsApp">Aprender a usar o WhatsApp</label>
+
+    <input
+        type="checkbox"
+        id="progressoWhatsApp"
+        onchange="atualizarProgresso()"
+    >
+        </div>
+
+        <div class="item-progresso">
+            <label for="progressoEmail">Aprender a usar o e-mail</label>
+            <input type="checkbox" id="progressoEmail"
+                onchange="atualizarProgresso()">
+        </div>
+
+        <div class="item-progresso">
+            <label for="progressoApps">Aprender a usar aplicativos</label>
+            <input type="checkbox" id="progressoApps"
+                onchange="atualizarProgresso()">
+        </div>
+
+        <div class="item-progresso">
+            <label for="progressoInternet">Aprender a navegar na internet</label>
+            <input type="checkbox" id="progressoInternet"
+                onchange="atualizarProgresso()">
+        </div>
+
+        <div class="item-progresso">
+            <label for="progressoSeguranca">Aprender sobre segurança digital</label>
+            <input type="checkbox" id="progressoSeguranca"
+                onchange="atualizarProgresso()">
+        </div>
+
+    </div>
+
+</section>
+    
+<section class="glossario">
+
+    <h2>Dicionário da Tecnologia</h2>
+
+    <p>
+        Aprenda o significado das principais palavras
+        utilizadas no mundo digital.
+    </p>
+      <label for="pesquisaGlossario">
+    Pesquisar palavras no dicionário:
+      </label>
+  
+        <input
+            type="text"
+            id="pesquisaGlossario"
+            placeholder="Pesquise uma palavra..."
+          >
+
+    <div class="lista-glossario">
+
+        <article class="termo">
+            <h3>Aplicativo</h3>
+            <p>
+                Programa instalado no celular ou computador
+                que permite realizar diferentes tarefas.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Navegador</h3>
+            <p>
+                Programa utilizado para acessar sites
+                na internet, como o Google Chrome.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Download</h3>
+            <p>
+                Ação de baixar um arquivo da internet
+                para seu dispositivo.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Link</h3>
+            <p>
+                Endereço ou ligação que leva você
+                a uma página, imagem ou conteúdo.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Senha</h3>
+            <p>
+                Código secreto utilizado para proteger
+                suas contas e informações.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Wi-Fi</h3>
+            <p>
+                Tecnologia que permite conectar aparelhos
+                à internet sem utilizar cabos.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>E-mail</h3>
+            <p>
+                Serviço utilizado para enviar e receber
+                mensagens pela internet.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Armazenamento</h3>
+            <p>
+                Espaço utilizado para guardar fotos,
+                vídeos, documentos e outros arquivos.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Bluetooth</h3>
+            <p>
+                Tecnologia que permite conectar aparelhos
+                próximos sem utilizar fios.
+            </p>
+        </article>
+
+        <article class="termo">
+            <h3>Link suspeito</h3>
+            <p>
+                Endereço que pode levar a páginas falsas
+                ou perigosas. Não clique sem verificar.
+            </p>
+        </article>
+
+    </div>
+
+    <p id="mensagemGlossario"></p>
+
+  
+<article class="termo">
+    <h3>Navegação</h3>
+    <p>
+        É o ato de visitar páginas e explorar conteúdos
+        na internet.
+    </p>
+    <p><strong>Exemplo:</strong> pesquisar uma receita no Google e abrir um site.</p>
+</article>
+
+<article class="termo">
+    <h3>Anexo</h3>
+    <p>
+        É um arquivo enviado junto com uma mensagem
+        ou e-mail.
+    </p>
+    <p><strong>Exemplo:</strong> enviar uma fotografia ou um documento por e-mail.</p>
+</article>
+
+<article class="termo">
+    <h3>Nuvem</h3>
+    <p>
+        É um serviço que permite guardar arquivos
+        em servidores acessíveis pela internet.
+    </p>
+    <p><strong>Exemplo:</strong> guardar fotos no Google Drive.</p>
+</article>
+
+<article class="termo">
+    <h3>Atualização</h3>
+    <p>
+        É uma nova versão de um aplicativo ou sistema,
+        que pode corrigir problemas e trazer melhorias.
+    </p>
+    <p><strong>Exemplo:</strong> atualizar o WhatsApp pela loja de aplicativos.</p>
+</article>
+
+<article class="termo">
+    <h3>QR Code</h3>
+    <p>
+        É um código formado por pequenos quadrados
+        que pode ser lido pela câmera do celular.
+    </p>
+    <p><strong>Exemplo:</strong> escanear um código para abrir um site.</p>
+</article>
+
+<article class="termo">
+    <h3>Spam</h3>
+    <p>
+        São mensagens indesejadas, geralmente enviadas
+        em grande quantidade.
+    </p>
+    <p><strong>Exemplo:</strong> receber vários anúncios não solicitados por e-mail.</p>
+</article>
+
+<article class="termo">
+    <h3>Login</h3>
+    <p>
+        É o processo de entrar em uma conta usando
+        informações de acesso.
+    </p>
+    <p><strong>Exemplo:</strong> informar seu e-mail e sua senha para acessar uma conta.</p>
+</article>
+
+<article class="termo">
+    <h3>Perfil</h3>
+    <p>
+        É o espaço pessoal de alguém dentro de uma
+        rede social ou aplicativo.
+    </p>
+    <p><strong>Exemplo:</strong> seu perfil no Instagram, com foto e informações.</p>
+</article>
+
+<article class="termo">
+    <h3>Backup</h3>
+    <p>
+        É uma cópia de segurança dos seus arquivos,
+        criada para evitar a perda de informações.
+    </p>
+    <p><strong>Exemplo:</strong> fazer uma cópia das fotos importantes.</p>
+</article>
+
+<article class="termo">
+    <h3>Inteligência artificial</h3>
+    <p>
+        É uma tecnologia que permite aos computadores
+        realizar tarefas como reconhecer imagens,
+        compreender perguntas e produzir textos.
+    </p>
+    <p><strong>Exemplo:</strong> utilizar um assistente virtual para tirar dúvidas.</p>
+</article>
+
+<article class="termo">
+    <h3>Link suspeito</h3>
+    <p>
+        É um endereço que pode levar a páginas falsas
+        ou perigosas.
+    </p>
+    <p><strong>Exemplo:</strong> receber uma mensagem desconhecida prometendo um prêmio por meio de um link.</p>
+</article>
+
+<article class="termo">
+    <h3>Armazenamento</h3>
+    <p>
+        É o espaço utilizado para guardar arquivos
+        em um celular ou computador.
+    </p>
+    <p><strong>Exemplo:</strong> guardar vídeos, documentos e fotografias no celular.</p>
+</article>
+
+<article class="termo">
+    <h3>Bluetooth</h3>
+    <p>
+        É uma tecnologia que permite conectar aparelhos
+        próximos sem utilizar fios.
+    </p>
+    <p><strong>Exemplo:</strong> conectar fones de ouvido sem fio ao celular.</p>
+</article>
+
+<article class="termo">
+    <h3>Aplicativo de mensagens</h3>
+    <p>
+        É um aplicativo utilizado para trocar mensagens,
+        fotografias, vídeos e áudios.
+    </p>
+    <p><strong>Exemplo:</strong> utilizar o WhatsApp para conversar com familiares.</p>
+</article>
+
+<article class="termo">
+    <h3>Dados móveis</h3>
+    <p>
+        São recursos da rede da operadora que permitem
+        acessar a internet pelo celular.
+    </p>
+    <p><strong>Exemplo:</strong> utilizar a internet do celular quando não há Wi-Fi disponível.</p>
+</article>
+
+
+</section>
+
+
+ </main>
+
+    <footer>
+        <p>Conecta Fácil - Tecnologia para todos.</p>
+    </footer>
+      <script src="script.js"></script>
+</body>
+
+</html>
