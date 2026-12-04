@@ -76,19 +76,63 @@ botaoContraste.onclick = function() {
 const botaoLer = document.getElementById("lerTexto");
 const botaoParar = document.getElementById("pararLeitura");
 
-botaoLer.onclick = function() {
-    window.speechSynthesis.cancel();
+let partesLeitura = [];
+let indiceParte = 0;
+let leituraAtiva = false;
 
-    const texto = document.querySelector("main").innerText;
-    const leitura = new SpeechSynthesisUtterance(texto);
+function lerProximaParte() {
+    if (!leituraAtiva || indiceParte >= partesLeitura.length) {
+        leituraAtiva = false;
+        return;
+    }
+
+    const leitura = new SpeechSynthesisUtterance(
+        partesLeitura[indiceParte]
+    );
 
     leitura.lang = "pt-BR";
     leitura.rate = 0.9;
 
+    leitura.onend = function() {
+        indiceParte++;
+        lerProximaParte();
+    };
+
     window.speechSynthesis.speak(leitura);
+}
+
+botaoLer.onclick = function() {
+    if (!("speechSynthesis" in window)) {
+        alert("Seu navegador não oferece suporte à leitura em voz alta.");
+        return;
+    }
+
+    window.speechSynthesis.cancel();
+
+    let texto = document.querySelector("main").innerText;
+    partesLeitura = [];
+
+    while (texto.length > 0) {
+        let corte = 180;
+
+        if (texto.length > corte) {
+            const espaco = texto.lastIndexOf(" ", corte);
+            if (espaco > 0) corte = espaco;
+        } else {
+            corte = texto.length;
+        }
+
+        partesLeitura.push(texto.substring(0, corte));
+        texto = texto.substring(corte).trim();
+    }
+
+    indiceParte = 0;
+    leituraAtiva = true;
+    lerProximaParte();
 };
 
 botaoParar.onclick = function() {
+    leituraAtiva = false;
     window.speechSynthesis.cancel();
 };
 
