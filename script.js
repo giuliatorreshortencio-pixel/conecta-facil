@@ -80,7 +80,6 @@ botaoLer.onclick = function() {
     window.speechSynthesis.cancel();
 
     const texto = document.querySelector("main").innerText;
-
     const leitura = new SpeechSynthesisUtterance(texto);
 
     leitura.lang = "pt-BR";
@@ -89,20 +88,9 @@ botaoLer.onclick = function() {
     window.speechSynthesis.speak(leitura);
 };
 
-// Parar a leitura
-
 botaoParar.onclick = function() {
     window.speechSynthesis.cancel();
-
-  const testeVoz = new SpeechSynthesisUtterance(
-    "Olá! Bem-vindo ao Conecta Fácil."
-);
-
-testeVoz.lang = "pt-BR";
-
-window.speechSynthesis.speak(testeVoz);
 };
-
 
 function corrigirQuizWhatsApp() {
 
